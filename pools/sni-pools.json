@@ -1,0 +1,1313 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T14:12:39Z",
+  "ttl_hours": 72,
+  "probe_meta": {
+    "source": "cn-direct",
+    "seed_total": 128,
+    "passed_total": 126,
+    "pass_ratio": 0.9844,
+    "min_pass_ratio": 0.2,
+    "min_total_pass": 10,
+    "probe_timeout_sec": 6,
+    "tls_min": "TLSv1.3",
+    "alpn": "h2",
+    "min_cert_days": 30
+  },
+  "blacklist": [
+    "addons.mozilla.org",
+    "www.mozilla.org",
+    "mozilla.org",
+    "www.ua.edu",
+    "www.lovelive-anime.jp",
+    "www.speedtest.net",
+    "gateway.icloud.com",
+    "itunes.apple.com",
+    "swdist.apple.com",
+    "swcdn.apple.com",
+    "updates.cdn-apple.com",
+    "mensura.cdn-apple.com",
+    "osxapps.itunes.apple.com",
+    "aod.itunes.apple.com",
+    "apps.apple.com",
+    "learn.microsoft.com",
+    "www.bing.com",
+    "www.yahoo.com",
+    "aws.amazon.com",
+    "s0.awsstatic.com",
+    "d1.awsstatic.com",
+    "dl.google.com",
+    "fonts.googleapis.com",
+    "www.google-analytics.com",
+    "www.googletagmanager.com",
+    "cdn.jsdelivr.net",
+    "cdnjs.cloudflare.com",
+    "www.datadoghq.com",
+    "www.shopify.com",
+    "www.logitech.com",
+    "www.cisco.com",
+    "www.dell.com",
+    "www.hp.com",
+    "www.asus.com",
+    "www.lenovo.com",
+    "www.coursera.org",
+    "www.udemy.com",
+    "www.wikipedia.org",
+    "*.apple.com",
+    "*.icloud.com",
+    "*.cdn-apple.com",
+    "*.mzstatic.com",
+    "*.microsoft.com",
+    "*.bing.com",
+    "*.msn.com",
+    "*.live.com",
+    "*.office.com",
+    "*.office365.com",
+    "*.windows.com",
+    "*.windowsupdate.com",
+    "*.azure.com",
+    "*.azureedge.net",
+    "*.google.com",
+    "*.googleapis.com",
+    "*.gstatic.com",
+    "*.googlevideo.com",
+    "*.youtube.com",
+    "*.yahoo.com",
+    "*.amazon.com",
+    "*.amazonaws.com",
+    "*.awsstatic.com",
+    "*.github.com",
+    "*.githubusercontent.com",
+    "*.github.io",
+    "*.gitlab.com",
+    "*.tesla.com",
+    "*.nvidia.com",
+    "*.amd.com",
+    "*.intel.com",
+    "*.oracle.com",
+    "*.samsung.com",
+    "*.sony.com",
+    "*.paypal.com",
+    "*.netflix.com",
+    "*.spotify.com",
+    "*.discord.com",
+    "*.telegram.org",
+    "*.whatsapp.com",
+    "*.facebook.com",
+    "*.instagram.com",
+    "*.twitter.com",
+    "*.x.com",
+    "*.tiktok.com",
+    "*.speedtest.net",
+    "*.wikimedia.org",
+    "*.steampowered.com",
+    "*.steamcommunity.com",
+    "*.steamstatic.com",
+    "*.epicgames.com",
+    "*.riotgames.com",
+    "*.blizzard.com",
+    "*.cloudflare.com",
+    "*.cloudflare.net",
+    "*.cloudflare-dns.com",
+    "*.workers.dev",
+    "*.pages.dev",
+    "*.fastly.net",
+    "*.fastlylb.net",
+    "*.akamai.net",
+    "*.akamaiedge.net",
+    "*.akamaized.net",
+    "*.akamaihd.net",
+    "*.edgesuite.net",
+    "*.edgekey.net",
+    "*.cloudfront.net",
+    "*.jsdelivr.net",
+    "*.baidu.com",
+    "*.qq.com",
+    "*.weixin.qq.com",
+    "*.taobao.com",
+    "*.tmall.com",
+    "*.aliyun.com",
+    "*.aliyuncs.com",
+    "*.jd.com",
+    "*.163.com",
+    "*.sina.com.cn",
+    "*.bilibili.com",
+    "*.douyin.com",
+    "*.zhihu.com",
+    "*.weibo.com",
+    "*.bytedance.com",
+    "*.tencent.com",
+    "*.myqcloud.com",
+    "*.huaweicloud.com",
+    "hiddify",
+    "3x-ui",
+    "x-ui",
+    "s-ui",
+    "marzban",
+    "v2ray",
+    "v2board",
+    "sspanel",
+    "hy2.",
+    "hysteria.",
+    "vless.",
+    "vmess.",
+    "reality.",
+    "trojan.",
+    "tuic.",
+    "singbox.",
+    "sing-box.",
+    "xray."
+  ],
+  "regions": {
+    "jp": [
+      {
+        "domain": "www.meiji.ac.jp",
+        "category": "edu",
+        "cn_rtt_ms": 82,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 66
+      },
+      {
+        "domain": "www.sophia.ac.jp",
+        "category": "edu",
+        "cn_rtt_ms": 83,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 133
+      },
+      {
+        "domain": "www.tsukuba.ac.jp",
+        "category": "edu",
+        "cn_rtt_ms": 89,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 78
+      },
+      {
+        "domain": "www.kyocera.co.jp",
+        "category": "enterprise",
+        "cn_rtt_ms": 184,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 75
+      },
+      {
+        "domain": "www.jpix.ad.jp",
+        "category": "telco",
+        "cn_rtt_ms": 203,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 162
+      },
+      {
+        "domain": "www.osaka-u.ac.jp",
+        "category": "edu",
+        "cn_rtt_ms": 215,
+        "http_code": 302,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 188
+      },
+      {
+        "domain": "ftp.yz.yamagata-u.ac.jp",
+        "category": "mirror",
+        "cn_rtt_ms": 238,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 76
+      },
+      {
+        "domain": "ftp.tsukuba.wide.ad.jp",
+        "category": "mirror",
+        "cn_rtt_ms": 246,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 77
+      },
+      {
+        "domain": "www.kyushu-u.ac.jp",
+        "category": "edu",
+        "cn_rtt_ms": 273,
+        "http_code": 302,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 188
+      },
+      {
+        "domain": "www.jp-bank.japanpost.jp",
+        "category": "enterprise",
+        "cn_rtt_ms": 407,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 39
+      },
+      {
+        "domain": "www.nhk.or.jp",
+        "category": "enterprise",
+        "cn_rtt_ms": 419,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 112
+      },
+      {
+        "domain": "www.kanazawa-u.ac.jp",
+        "category": "edu",
+        "cn_rtt_ms": 479,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 96
+      },
+      {
+        "domain": "www.softbank.jp",
+        "category": "telco",
+        "cn_rtt_ms": 527,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 35
+      },
+      {
+        "domain": "www.jaxa.jp",
+        "category": "edu",
+        "cn_rtt_ms": 1602,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 188
+      },
+      {
+        "domain": "www.nii.ac.jp",
+        "category": "edu",
+        "cn_rtt_ms": 2728,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 58
+      },
+      {
+        "domain": "www.ritsumei.ac.jp",
+        "category": "edu",
+        "cn_rtt_ms": 3694,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 162
+      }
+    ],
+    "sg": [
+      {
+        "domain": "www.edb.gov.sg",
+        "category": "enterprise",
+        "cn_rtt_ms": 83,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 154
+      },
+      {
+        "domain": "www.a-star.edu.sg",
+        "category": "edu",
+        "cn_rtt_ms": 89,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 162
+      },
+      {
+        "domain": "www.imda.gov.sg",
+        "category": "enterprise",
+        "cn_rtt_ms": 98,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 103
+      },
+      {
+        "domain": "www.np.edu.sg",
+        "category": "edu",
+        "cn_rtt_ms": 102,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 117
+      },
+      {
+        "domain": "www.smu.edu.sg",
+        "category": "edu",
+        "cn_rtt_ms": 353,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 172
+      },
+      {
+        "domain": "www.starhub.com",
+        "category": "telco",
+        "cn_rtt_ms": 377,
+        "http_code": 307,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 30
+      },
+      {
+        "domain": "www.mpa.gov.sg",
+        "category": "enterprise",
+        "cn_rtt_ms": 392,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 50
+      },
+      {
+        "domain": "www.singaporetech.edu.sg",
+        "category": "edu",
+        "cn_rtt_ms": 412,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 94
+      },
+      {
+        "domain": "www.wilmar-international.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 423,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 38
+      },
+      {
+        "domain": "www.sutd.edu.sg",
+        "category": "edu",
+        "cn_rtt_ms": 442,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 61
+      },
+      {
+        "domain": "www.singtel.com",
+        "category": "telco",
+        "cn_rtt_ms": 449,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 30
+      },
+      {
+        "domain": "www.spgroup.com.sg",
+        "category": "enterprise",
+        "cn_rtt_ms": 578,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "fastly",
+        "cert_days": 89
+      },
+      {
+        "domain": "www.tp.edu.sg",
+        "category": "edu",
+        "cn_rtt_ms": 667,
+        "http_code": 302,
+        "kex": "X25519MLKEM768",
+        "cdn": "fastly",
+        "cert_days": 188
+      },
+      {
+        "domain": "www.nus.edu.sg",
+        "category": "edu",
+        "cn_rtt_ms": 945,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 89
+      },
+      {
+        "domain": "mirror.freedif.org",
+        "category": "mirror",
+        "cn_rtt_ms": 1236,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 89
+      },
+      {
+        "domain": "mirror.jingk.ai",
+        "category": "mirror",
+        "cn_rtt_ms": 2348,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 88
+      }
+    ],
+    "hk": [
+      {
+        "domain": "www.hongkongpost.hk",
+        "category": "enterprise",
+        "cn_rtt_ms": 74,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 125
+      },
+      {
+        "domain": "www.hsu.edu.hk",
+        "category": "edu",
+        "cn_rtt_ms": 101,
+        "http_code": 302,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 126
+      },
+      {
+        "domain": "www.astri.org",
+        "category": "edu",
+        "cn_rtt_ms": 373,
+        "http_code": 302,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 88
+      },
+      {
+        "domain": "www.hkbn.net",
+        "category": "telco",
+        "cn_rtt_ms": 387,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 54
+      },
+      {
+        "domain": "www.towngas.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 418,
+        "http_code": 307,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 126
+      },
+      {
+        "domain": "www.mtr.com.hk",
+        "category": "enterprise",
+        "cn_rtt_ms": 434,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 125
+      },
+      {
+        "domain": "www.cityu.edu.hk",
+        "category": "edu",
+        "cn_rtt_ms": 448,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 78
+      },
+      {
+        "domain": "www.dahsing.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 481,
+        "http_code": 307,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 70
+      },
+      {
+        "domain": "www.hkma.gov.hk",
+        "category": "enterprise",
+        "cn_rtt_ms": 525,
+        "http_code": 301,
+        "kex": "X25519",
+        "cdn": "edgeone",
+        "cert_days": 75
+      },
+      {
+        "domain": "hkust.edu.hk",
+        "category": "edu",
+        "cn_rtt_ms": 592,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 67
+      },
+      {
+        "domain": "www.hkex.com.hk",
+        "category": "enterprise",
+        "cn_rtt_ms": 725,
+        "http_code": 302,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 116
+      },
+      {
+        "domain": "www.hko.gov.hk",
+        "category": "enterprise",
+        "cn_rtt_ms": 966,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 173
+      },
+      {
+        "domain": "www.info.gov.hk",
+        "category": "enterprise",
+        "cn_rtt_ms": 2222,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "edgeone",
+        "cert_days": 171
+      },
+      {
+        "domain": "www.hku.hk",
+        "category": "edu",
+        "cn_rtt_ms": 2232,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "fastly",
+        "cert_days": 34
+      },
+      {
+        "domain": "www.landsd.gov.hk",
+        "category": "enterprise",
+        "cn_rtt_ms": 2377,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "edgeone",
+        "cert_days": 71
+      }
+    ],
+    "uk": [
+      {
+        "domain": "www.manchester.ac.uk",
+        "category": "edu",
+        "cn_rtt_ms": 92,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 104
+      },
+      {
+        "domain": "www.birmingham.ac.uk",
+        "category": "edu",
+        "cn_rtt_ms": 155,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 98
+      },
+      {
+        "domain": "www.bt.com",
+        "category": "telco",
+        "cn_rtt_ms": 318,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 70
+      },
+      {
+        "domain": "www.baesystems.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 346,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 35
+      },
+      {
+        "domain": "www.shell.co.uk",
+        "category": "enterprise",
+        "cn_rtt_ms": 356,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 45
+      },
+      {
+        "domain": "www.bankofengland.co.uk",
+        "category": "enterprise",
+        "cn_rtt_ms": 374,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 56
+      },
+      {
+        "domain": "www.arm.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 394,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 114
+      },
+      {
+        "domain": "www.nhs.uk",
+        "category": "enterprise",
+        "cn_rtt_ms": 409,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 34
+      },
+      {
+        "domain": "www.st-andrews.ac.uk",
+        "category": "edu",
+        "cn_rtt_ms": 424,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 69
+      },
+      {
+        "domain": "www.leeds.ac.uk",
+        "category": "edu",
+        "cn_rtt_ms": 428,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 172
+      },
+      {
+        "domain": "mirrors.ukfast.co.uk",
+        "category": "mirror",
+        "cn_rtt_ms": 563,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 58
+      },
+      {
+        "domain": "www.aa.net.uk",
+        "category": "telco",
+        "cn_rtt_ms": 590,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 31
+      },
+      {
+        "domain": "www.reading.ac.uk",
+        "category": "edu",
+        "cn_rtt_ms": 591,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 93
+      },
+      {
+        "domain": "www.gsk.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 830,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 45
+      },
+      {
+        "domain": "www.lse.ac.uk",
+        "category": "edu",
+        "cn_rtt_ms": 1068,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 164
+      },
+      {
+        "domain": "www.nottingham.ac.uk",
+        "category": "edu",
+        "cn_rtt_ms": 3137,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 157
+      }
+    ],
+    "us": [
+      {
+        "domain": "www.wisc.edu",
+        "category": "edu",
+        "cn_rtt_ms": 81,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 179
+      },
+      {
+        "domain": "www.tamu.edu",
+        "category": "edu",
+        "cn_rtt_ms": 87,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 157
+      },
+      {
+        "domain": "www.psu.edu",
+        "category": "edu",
+        "cn_rtt_ms": 93,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 97
+      },
+      {
+        "domain": "www.washington.edu",
+        "category": "edu",
+        "cn_rtt_ms": 418,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 70
+      },
+      {
+        "domain": "mirror.arizona.edu",
+        "category": "mirror",
+        "cn_rtt_ms": 437,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 44
+      },
+      {
+        "domain": "www.micron.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 440,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 75
+      },
+      {
+        "domain": "www.honeywell.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 443,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 140
+      },
+      {
+        "domain": "www.harvard.edu",
+        "category": "edu",
+        "cn_rtt_ms": 447,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 46
+      },
+      {
+        "domain": "www.ti.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 461,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 127
+      },
+      {
+        "domain": "mirrors.kernel.org",
+        "category": "mirror",
+        "cn_rtt_ms": 517,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 33
+      },
+      {
+        "domain": "www.virginia.edu",
+        "category": "edu",
+        "cn_rtt_ms": 649,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 154
+      },
+      {
+        "domain": "www.sonic.com",
+        "category": "telco",
+        "cn_rtt_ms": 652,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 76
+      },
+      {
+        "domain": "www.internet2.edu",
+        "category": "telco",
+        "cn_rtt_ms": 659,
+        "http_code": 301,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 157
+      },
+      {
+        "domain": "mirror.umd.edu",
+        "category": "mirror",
+        "cn_rtt_ms": 957,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 88
+      },
+      {
+        "domain": "mirrors.mit.edu",
+        "category": "mirror",
+        "cn_rtt_ms": 1651,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 69
+      },
+      {
+        "domain": "mirrors.ocf.berkeley.edu",
+        "category": "mirror",
+        "cn_rtt_ms": 1783,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 30
+      }
+    ],
+    "my": [
+      {
+        "domain": "www.vitrox.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 88,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 194
+      },
+      {
+        "domain": "www.celcomdigi.com",
+        "category": "telco",
+        "cn_rtt_ms": 119,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 68
+      },
+      {
+        "domain": "www.apu.edu.my",
+        "category": "edu",
+        "cn_rtt_ms": 147,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 129
+      },
+      {
+        "domain": "www.petronas.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 164,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 113
+      },
+      {
+        "domain": "www.ipserverone.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 200,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 152
+      },
+      {
+        "domain": "www.ijm.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 253,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 51
+      },
+      {
+        "domain": "www.mynic.my",
+        "category": "telco",
+        "cn_rtt_ms": 347,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 141
+      },
+      {
+        "domain": "www.mmu.edu.my",
+        "category": "edu",
+        "cn_rtt_ms": 349,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 47
+      },
+      {
+        "domain": "www.curtin.edu.my",
+        "category": "edu",
+        "cn_rtt_ms": 458,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 143
+      },
+      {
+        "domain": "www.pos.com.my",
+        "category": "enterprise",
+        "cn_rtt_ms": 514,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "akamai",
+        "cert_days": 100
+      },
+      {
+        "domain": "www.help.edu.my",
+        "category": "edu",
+        "cn_rtt_ms": 567,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 80
+      },
+      {
+        "domain": "www.maxis.com.my",
+        "category": "telco",
+        "cn_rtt_ms": 596,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 55
+      },
+      {
+        "domain": "www.mdec.my",
+        "category": "enterprise",
+        "cn_rtt_ms": 678,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "akamai",
+        "cert_days": 80
+      },
+      {
+        "domain": "www.uthm.edu.my",
+        "category": "edu",
+        "cn_rtt_ms": 1141,
+        "http_code": 301,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 74
+      },
+      {
+        "domain": "www.unifi.com.my",
+        "category": "telco",
+        "cn_rtt_ms": 1784,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 53
+      }
+    ],
+    "de": [
+      {
+        "domain": "www.uni-leipzig.de",
+        "category": "edu",
+        "cn_rtt_ms": 328,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 45
+      },
+      {
+        "domain": "www.fau.de",
+        "category": "edu",
+        "cn_rtt_ms": 343,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 154
+      },
+      {
+        "domain": "www.uni-kiel.de",
+        "category": "edu",
+        "cn_rtt_ms": 345,
+        "http_code": 307,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 171
+      },
+      {
+        "domain": "www.uni-freiburg.de",
+        "category": "edu",
+        "cn_rtt_ms": 389,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 115
+      },
+      {
+        "domain": "www.continental.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 394,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 195
+      },
+      {
+        "domain": "www.bundesbank.de",
+        "category": "enterprise",
+        "cn_rtt_ms": 395,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 110
+      },
+      {
+        "domain": "www.fraunhofer.de",
+        "category": "edu",
+        "cn_rtt_ms": 428,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 126
+      },
+      {
+        "domain": "www.denic.de",
+        "category": "telco",
+        "cn_rtt_ms": 438,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 80
+      },
+      {
+        "domain": "www.netcup.com",
+        "category": "telco",
+        "cn_rtt_ms": 498,
+        "http_code": 302,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 154
+      },
+      {
+        "domain": "www.uni-goettingen.de",
+        "category": "edu",
+        "cn_rtt_ms": 498,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 190
+      },
+      {
+        "domain": "www.dfn.de",
+        "category": "edu",
+        "cn_rtt_ms": 518,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 113
+      },
+      {
+        "domain": "www.hetzner.com",
+        "category": "telco",
+        "cn_rtt_ms": 522,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 36
+      },
+      {
+        "domain": "mirror.dogado.de",
+        "category": "mirror",
+        "cn_rtt_ms": 541,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 82
+      },
+      {
+        "domain": "www.vodafone.de",
+        "category": "telco",
+        "cn_rtt_ms": 541,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 155
+      },
+      {
+        "domain": "www.tu-dresden.de",
+        "category": "edu",
+        "cn_rtt_ms": 565,
+        "http_code": 302,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 114
+      },
+      {
+        "domain": "www.kit.edu",
+        "category": "edu",
+        "cn_rtt_ms": 652,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 35
+      }
+    ],
+    "default": [
+      {
+        "domain": "www.sydney.edu.au",
+        "category": "edu",
+        "cn_rtt_ms": 89,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 57
+      },
+      {
+        "domain": "www.mcgill.ca",
+        "category": "edu",
+        "cn_rtt_ms": 101,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "cloudfront",
+        "cert_days": 194
+      },
+      {
+        "domain": "www.sidn.nl",
+        "category": "telco",
+        "cn_rtt_ms": 336,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 141
+      },
+      {
+        "domain": "mirror.init7.net",
+        "category": "mirror",
+        "cn_rtt_ms": 394,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 73
+      },
+      {
+        "domain": "www.kernel.org",
+        "category": "mirror",
+        "cn_rtt_ms": 403,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "fastly",
+        "cert_days": 126
+      },
+      {
+        "domain": "www.uva.nl",
+        "category": "edu",
+        "cn_rtt_ms": 409,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 42
+      },
+      {
+        "domain": "www.tuwien.at",
+        "category": "edu",
+        "cn_rtt_ms": 504,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 44
+      },
+      {
+        "domain": "www.dtu.dk",
+        "category": "edu",
+        "cn_rtt_ms": 516,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 151
+      },
+      {
+        "domain": "www.univie.ac.at",
+        "category": "edu",
+        "cn_rtt_ms": 548,
+        "http_code": 200,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 197
+      },
+      {
+        "domain": "www.uio.no",
+        "category": "edu",
+        "cn_rtt_ms": 553,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 69
+      },
+      {
+        "domain": "www.canonical.com",
+        "category": "enterprise",
+        "cn_rtt_ms": 634,
+        "http_code": 301,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 66
+      },
+      {
+        "domain": "www.debian.org",
+        "category": "enterprise",
+        "cn_rtt_ms": 639,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 65
+      },
+      {
+        "domain": "ftp.lysator.liu.se",
+        "category": "mirror",
+        "cn_rtt_ms": 642,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 84
+      },
+      {
+        "domain": "www.ams-ix.net",
+        "category": "telco",
+        "cn_rtt_ms": 659,
+        "http_code": 301,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 64
+      },
+      {
+        "domain": "www.archlinux.org",
+        "category": "enterprise",
+        "cn_rtt_ms": 1549,
+        "http_code": 301,
+        "kex": "X25519",
+        "cdn": "none",
+        "cert_days": 71
+      },
+      {
+        "domain": "www.opensuse.org",
+        "category": "enterprise",
+        "cn_rtt_ms": 2277,
+        "http_code": 200,
+        "kex": "X25519MLKEM768",
+        "cdn": "none",
+        "cert_days": 36
+      }
+    ]
+  }
+}
